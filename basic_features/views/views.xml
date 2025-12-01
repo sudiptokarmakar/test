@@ -1,0 +1,30 @@
+<odoo>
+    <data>
+<!--        form view-->
+        <record model="ir.ui.view" id="basic_features.list">
+            <field name="name">basic_features list</field>
+            <field name="model">basic_features.basic_features</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="name"/>
+                    <field name="value"/>
+                    <field name="value3"/>
+<!--                    <field name="currency_id"/>-->
+                    <field name="value5"/>
+
+                </list>
+            </field>
+        </record>
+<!--        actions-->
+        <record model="ir.actions.act_window" id="basic_features_action_window">
+            <field name="name">basic_features window</field>
+            <field name="res_model">basic_features.basic_features</field>
+            <field name="view_mode">list,form,kanban</field>
+        </record>
+<!--        menus-->
+        <menuitem name="basic_features" id="basic_features.menu_root"/>
+        <menuitem name="Menu 1" id="basic_features.menu_1" parent="basic_features.menu_root"/>
+        <menuitem name="Menu 2" id="basic_features.menu_2" parent="basic_features.menu_root" action="basic_features_action_window"/>
+
+    </data>
+</odoo>
